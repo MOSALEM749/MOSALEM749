@@ -2,35 +2,34 @@
 
 ### BI Developer / Data Engineer
 
-Experienced in building end-to-end data solutions across different data domains, from raw data extraction and ETL development to data warehousing and interactive Power BI dashboards.
+I build data solutions that connect the dots between raw data and business decisions. My work combines data engineering and business intelligence, covering everything from data integration and ETL pipelines to data warehousing and Power BI dashboards.
 
 ## About Me
 
-I focus on combining data engineering and business intelligence to build reliable data solutions, automate workflows, and turn complex data into meaningful business insights.
+I enjoy working on the full data journey: understanding the problem, figuring out the data, building the solution, and making sure it keeps working.
 
 ## Experience
 
 **Teleperformance — BI Developer / Data Engineer**
-- Take end-to-end ownership of data projects, from client requirements and data collection to ETL, data warehousing, and Power BI dashboards.
-- Build and automate data workflows using Python and SQL Server, and maintain delivered solutions.
+- Managing end-to-end data projects, from client requirements and data collection to ETL, data warehousing, and Power BI reporting.
+- Building automated data workflows using Python and SQL Server.
 
 **Huawei — BI Developer / Data Engineer**
-- Worked with large-scale telecom data in the CEM / SmartCare domain.
-- Developed Hadoop-to-PostgreSQL workflows using R and SQL.
-- Built Power BI dashboards and automated KPI/KQI reports.
+- Worked on telecom data and analytics within the CEM / SmartCare domain.
+- Built Hadoop-to-PostgreSQL workflows using R and SQL.
+- Developed Power BI dashboards and automated KPI/KQI reports.
 
 ## Tech Stack
 
-**Languages:** Python · SQL · R
+| Category | Technologies |
+|---|---|
+| Programming | Python · SQL · R |
+| BI & Visualization | Power BI · DAX · Power Query · Excel |
+| Databases | SQL Server · PostgreSQL · MySQL |
+| Big Data | Hadoop · HDFS · Hive · Apache Spark |
+| Data Engineering | ETL/ELT · Data Warehousing · Data Modeling · Automation |
 
-**BI & Analytics:** Power BI · DAX · Power Query · Excel
-
-**Databases:** SQL Server · PostgreSQL · MySQL
-
-**Big Data:** Hadoop · HDFS · Hive · Apache Spark
-
-**Concepts:** ETL/ELT · Data Warehousing · Data Modeling · Data Integration · Automation
-
-## Let's Connect
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-osama-4bb758234)
+
